@@ -123,3 +123,4 @@ It runs at standard host sample rates up to 192 kHz, so it works in both 44.1 kH
 Nugen Audio and Monofilter are trademarks of Nugen Audio. This page is an independent guide and is not affiliated with or endorsed by the vendor. Plugin formats, presets, and host behavior depend on your DAW version and installation.
 
 <!-- m:7b4aa07fe8 -->
+
